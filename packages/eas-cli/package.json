@@ -63,7 +63,7 @@
     "keychain": "1.5.0",
     "log-symbols": "4.1.0",
     "mime": "3.0.0",
-    "minimatch": "5.1.2",
+    "minimatch": "5.1.8",
     "minizlib": "3.0.1",
     "nanoid": "3.3.8",
     "node-fetch": "2.6.7",
@@ -89,7 +89,7 @@
     "untildify": "4.0.0",
     "uuid": "9.0.1",
     "wrap-ansi": "7.0.0",
-    "yaml": "2.6.0",
+    "yaml": "2.8.3",
     "zod": "^3.23.8"
   },
   "devDependencies": {
